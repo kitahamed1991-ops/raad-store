@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useMemo, useState } from "react";
 import { createRoot } from "react-dom/client";
 import {
   Search,
@@ -38,6 +38,15 @@ const categories = [
 ];
 
 function App() {
+  const [searchTerm, setSearchTerm] = useState("");
+  const filteredCategories = useMemo(() => {
+    const normalized = searchTerm.trim().toLocaleLowerCase("ar");
+    if (!normalized) return categories;
+    return categories.filter((category) =>
+      (category.title + " " + category.subtitle).toLocaleLowerCase("ar").includes(normalized)
+    );
+  }, [searchTerm]);
+
   return (
     <div className="app" dir="rtl">
       <header className="topbar">
@@ -90,6 +99,8 @@ function App() {
           <Search size={20} />
           <input
             type="search"
+            value={searchTerm}
+            onChange={(event) => setSearchTerm(event.target.value)}
             placeholder="ابحث عن لعبة أو تطبيق أو اشتراك..."
             aria-label="البحث في المتجر"
           />
@@ -105,8 +116,7 @@ function App() {
           </div>
 
           <div className="category-grid">
-            {categories.map((category) => {
-              const Icon = category.icon;
+            {filteredCategories.map((category) => {
               return (
                 <article
                   className={`category-card ${category.className}`}
@@ -131,6 +141,11 @@ function App() {
               );
             })}
           </div>
+          {filteredCategories.length === 0 && (
+            <p className="empty-search" role="status">
+              مفيش قسم مطابق لبحثك. جرّب كلمة تانية.
+            </p>
+          )}
         </section>
 
         <section className="discover">
