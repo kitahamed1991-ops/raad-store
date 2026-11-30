@@ -303,13 +303,18 @@ a {
   flex: 0 0 88px;
   width: 88px;
   height: 88px;
-  display: grid;
-  place-items: center;
+  overflow: hidden;
   border: 1px solid rgba(76, 52, 23, .35);
   border-radius: 18px;
-  color: #302313;
   background: linear-gradient(145deg, #f6e9c9, #c5a36b);
-  box-shadow: inset 0 1px 4px rgba(255,255,255,.7);
+  box-shadow: inset 0 1px 4px rgba(255,255,255,.7), 0 5px 12px rgba(53, 35, 13, .16);
+}
+
+.category-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .category-info {
@@ -502,9 +507,10 @@ footer small {
     border-radius: 13px;
   }
 
-  .category-art svg {
-    width: 34px;
-    height: 34px;
+  .category-art {
+    width: 61px;
+    height: 61px;
+    flex-basis: 61px;
   }
 
   .category-info h3 {
