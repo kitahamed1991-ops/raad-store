@@ -170,7 +170,7 @@ function App() {
           )}
         </section>
 
-        <section className="discover" id="discover">
+        <a className="discover" id="discover" href="#categories">
           <div className="discover-icon">
             <Sparkles size={30} />
           </div>
@@ -180,7 +180,7 @@ function App() {
             <p>عروض وخدمات رقمية جديدة في مكان واحد.</p>
           </div>
           <ChevronLeft className="discover-arrow" size={24} />
-        </section>
+        </a>
       </main>
 
       {(activePanel || selectedCategory) && (
@@ -193,15 +193,15 @@ function App() {
               <>
                 <p>اختار نوع التطبيق الذي تريد استكشافه:</p>
                 <div className="panel-options">
-                  <button onClick={() => setSelectedCategory({ ...selectedCategory, title: "التطبيقات الصوتية", subtitle: "تطبيقات الشات والصوت" })}>التطبيقات الصوتية</button>
-                  <button onClick={() => setSelectedCategory({ ...selectedCategory, title: "تطبيقات اللايف", subtitle: "منصات البث واللايف" })}>تطبيقات اللايف</button>
+                  <button onClick={() => setSelectedCategory({ ...selectedCategory, id: "voice", title: "التطبيقات الصوتية", subtitle: "تطبيقات الشات والصوت" })}>التطبيقات الصوتية</button>
+                  <button onClick={() => setSelectedCategory({ ...selectedCategory, id: "live", title: "تطبيقات اللايف", subtitle: "منصات البث واللايف" })}>تطبيقات اللايف</button>
                 </div>
                 <p className="panel-note">سيظهر كتالوج المنتجات بعد إتمام ربط المورد ومراجعة الأسعار.</p>
               </>
             ) : selectedCategory ? (
               <p className="panel-note">القسم ظاهر في المتجر. سيتم عرض المنتجات والأسعار بعد تجهيز الكتالوج وربط المورد بأمان.</p>
             ) : activePanel === "account" ? (
-              <p className="panel-note">تسجيل الدخول وإنشاء الحسابات سيتم تفعليهما في مرحلة الحسابات، بعد تجهيز النظام الخلفي.</p>
+              <p className="panel-note">تسجيل الدخول وإنشاء الحسابات سيتم تفعيلها في مرحلة الحسابات، بعد تجهيز النظام الخلفي.</p>
             ) : (
               <p className="panel-note">المحفظة والإيداع سيُفعّلان بعد إعداد وسائل الدفع والتحقق المالي. لا توجد معاملات مالية مفعّلة حاليًا.</p>
             )}
