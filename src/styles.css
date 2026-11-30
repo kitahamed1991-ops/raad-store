@@ -280,6 +280,16 @@ a {
   gap: 20px;
 }
 
+.empty-search {
+  margin: 18px 0 0;
+  padding: 16px;
+  border: 1px dashed rgba(65, 46, 22, .45);
+  border-radius: 12px;
+  color: #352817;
+  text-align: center;
+  font-weight: 800;
+}
+
 .category-card {
   position: relative;
   min-height: 180px;
