@@ -3,13 +3,13 @@
 :root {
   font-family: "Cairo", sans-serif;
   color: #17130d;
-  background: #17130d;
+  background: #c9ad78;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
-  --gold: #c6a66b;
-  --gold-light: #ead7a5;
-  --gold-dark: #82643a;
+  --gold: #8b6a38;
+  --gold-light: #f1dfb7;
+  --gold-dark: #76552f;
   --black: #17130d;
   --red: #c92727;
 }
@@ -47,8 +47,8 @@ a {
   min-height: 100vh;
   overflow: hidden;
   background:
-    radial-gradient(ellipse at 50% 0%, #4a3920 0%, transparent 45%),
-    #17130d;
+    radial-gradient(ellipse at 50% 0%, rgba(255,255,255,.58) 0%, transparent 48%),
+    linear-gradient(135deg, #ead8ad 0%, #c5a36b 48%, #a47c45 100%);
 }
 
 .topbar {
@@ -58,21 +58,21 @@ a {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 1px solid rgba(218, 184, 119, 0.2);
+  border-bottom: 1px solid rgba(65, 46, 22, 0.22);
 }
 
 .brand {
   display: flex;
   align-items: center;
   gap: 10px;
-  color: var(--gold-light);
+  color: #21180d;
   font-size: 23px;
   font-weight: 900;
   letter-spacing: 1px;
 }
 
 .brand-light {
-  color: #fff0ce;
+  color: #60451f;
 }
 
 .brand-mark {
@@ -80,13 +80,13 @@ a {
   height: 39px;
   display: grid;
   place-items: center;
-  border: 1px solid var(--gold);
+  border: 1px solid #806033;
   border-radius: 11px;
-  color: var(--gold-light);
+  color: #21180d;
   font-family: Georgia, serif;
   font-size: 27px;
-  background: linear-gradient(135deg, #5d4726, #1e1911);
-  box-shadow: 0 0 18px rgba(198, 166, 107, 0.18);
+  background: linear-gradient(135deg, #f7e8c5, #b58d50);
+  box-shadow: 0 0 18px rgba(74, 49, 18, 0.16);
 }
 
 .icon-button {
@@ -94,10 +94,10 @@ a {
   height: 42px;
   display: grid;
   place-items: center;
-  border: 1px solid rgba(218, 184, 119, 0.25);
+  border: 1px solid rgba(75, 52, 23, 0.3);
   border-radius: 12px;
-  color: var(--gold-light);
-  background: rgba(255, 255, 255, 0.04);
+  color: #21180d;
+  background: rgba(255, 248, 230, 0.35);
   cursor: pointer;
 }
 
@@ -228,20 +228,20 @@ a {
   border: 1px solid rgba(198, 166, 107, .4);
   border-radius: 13px;
   color: var(--gold-light);
-  background: #252017;
+  background: rgba(255, 246, 224, 0.72);
 }
 
 .search-section input {
   width: 100%;
   border: 0;
   outline: 0;
-  color: #fff1d0;
+  color: #21180d;
   background: transparent;
   font-size: 14px;
 }
 
 .search-section input::placeholder {
-  color: #a99a7c;
+  color: #766044;
 }
 
 .categories-section,
@@ -258,12 +258,12 @@ a {
 }
 
 .section-kicker {
-  color: var(--gold);
+  color: #62451f;
 }
 
 .section-heading h2 {
   margin: 2px 0 0;
-  color: #f3e4c3;
+  color: #21180d;
   font-size: 27px;
   font-weight: 900;
 }
@@ -391,13 +391,13 @@ a {
 
 footer {
   padding: 30px 20px;
-  border-top: 1px solid rgba(198,166,107,.2);
-  color: #c8b58d;
+  border-top: 1px solid rgba(65,46,22,.25);
+  color: #3b2b18;
   text-align: center;
 }
 
 .footer-brand {
-  color: var(--gold-light);
+  color: #21180d;
   font-size: 21px;
   font-weight: 900;
   letter-spacing: 2px;
@@ -409,7 +409,7 @@ footer p {
 }
 
 footer small {
-  color: #897b60;
+  color: #624d30;
   font-size: 11px;
 }
 
