@@ -1,11 +1,6 @@
 import React from "react";
 import { createRoot } from "react-dom/client";
 import {
-  Gamepad2,
-  Headphones,
-  Radio,
-  Tv,
-  CreditCard,
   Search,
   UserRound,
   Wallet,
@@ -19,25 +14,25 @@ const categories = [
   {
     title: "شحن الألعاب",
     subtitle: "اشحن ألعابك المفضلة",
-    icon: Gamepad2,
+    image: "https://images.unsplash.com/photo-1593305841991-05c4f7c8f6b5?auto=format&fit=crop&w=500&q=85",
     className: "games",
   },
   {
     title: "شحن التطبيقات",
     subtitle: "تطبيقات الشات والصوت",
-    icon: Headphones,
+    image: "https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=500&q=85",
     className: "apps",
   },
   {
     title: "اشتراكات التلفاز",
     subtitle: "ترفيه ومشاهدة بلا حدود",
-    icon: Tv,
+    image: "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=500&q=85",
     className: "tv",
   },
   {
     title: "بطاقات الدفع",
     subtitle: "بطاقات رقمية متنوعة",
-    icon: CreditCard,
+    image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=500&q=85",
     className: "cards",
   },
 ];
@@ -118,7 +113,12 @@ function App() {
                   key={category.title}
                 >
                   <div className="category-art">
-                    <Icon size={46} strokeWidth={1.4} />
+                    <img
+                      className="category-image"
+                      src={category.image}
+                      alt={category.title}
+                      loading="lazy"
+                    />
                   </div>
                   <div className="category-info">
                     <h3>{category.title}</h3>
